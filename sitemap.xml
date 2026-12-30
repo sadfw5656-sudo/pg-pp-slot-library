@@ -1,8 +1,19 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-PROJECT.pages.dev/</loc></url>
-  <url><loc>https://YOUR-PROJECT.pages.dev/pg/mahjong-ways/</loc></url>
-  <url><loc>https://YOUR-PROJECT.pages.dev/pg/fortune-tiger/</loc></url>
-  <url><loc>https://YOUR-PROJECT.pages.dev/pp/sweet-bonanza/</loc></url>
-  <url><loc>https://YOUR-PROJECT.pages.dev/pp/gates-of-olympus/</loc></url>
+  <url>
+    <loc>https://nameless-tooth-93f3.sadfw5656.workers.dev/</loc>
+  </url>
+  <url>
+    <loc>https://nameless-tooth-93f3.sadfw5656.workers.dev/pg/mahjong-ways/</loc>
+  </url>
+  <url>
+    <loc>https://nameless-tooth-93f3.sadfw5656.workers.dev/pg/fortune-tiger/</loc>
+  </url>
+  <url>
+    <loc>https://nameless-tooth-93f3.sadfw5656.workers.dev/pp/sweet-bonanza/</loc>
+  </url>
+  <url>
+    <loc>https://nameless-tooth-93f3.sadfw5656.workers.dev/pp/gates-of-olympus/</loc>
+  </url>
 </urlset>
