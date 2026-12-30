@@ -1,0 +1,62 @@
+[
+  {
+    "id": "mahjong-ways",
+    "brand": "PG电子",
+    "brandKey": "pg",
+    "name": "Mahjong Ways",
+    "category": "连线消除 / Ways",
+    "description": "以麻将牌面为主题的电子游戏资料页，介绍基础玩法、符号类别与常见规则项目。",
+    "keywords": [
+      "Mahjong Ways 玩法",
+      "Mahjong Ways 怎么玩",
+      "Mahjong Ways 游戏介绍",
+      "Mahjong Ways RTP",
+      "Mahjong Ways 免费旋转"
+    ]
+  },
+  {
+    "id": "fortune-tiger",
+    "brand": "PG电子",
+    "brandKey": "pg",
+    "name": "Fortune Tiger",
+    "category": "老虎机 / 主题玩法",
+    "description": "以老虎与节庆元素为主题的电子游戏资料页，整理游戏主题、符号与规则信息。",
+    "keywords": [
+      "Fortune Tiger 玩法",
+      "Fortune Tiger 怎么玩",
+      "Fortune Tiger 游戏介绍",
+      "Fortune Tiger RTP",
+      "Fortune Tiger 最高奖金"
+    ]
+  },
+  {
+    "id": "sweet-bonanza",
+    "brand": "PP电子",
+    "brandKey": "pp",
+    "name": "Sweet Bonanza",
+    "category": "消除玩法 / 糖果主题",
+    "description": "以糖果和水果为主题的电子游戏资料页，介绍消除玩法、符号和功能规则。",
+    "keywords": [
+      "Sweet Bonanza 玩法",
+      "Sweet Bonanza 怎么玩",
+      "Sweet Bonanza 游戏介绍",
+      "Sweet Bonanza RTP",
+      "Sweet Bonanza 免费旋转"
+    ]
+  },
+  {
+    "id": "gates-of-olympus",
+    "brand": "PP电子",
+    "brandKey": "pp",
+    "name": "Gates of Olympus",
+    "category": "掉落玩法 / 神话主题",
+    "description": "以希腊神话为主题的电子游戏资料页，整理掉落机制、符号与功能规则。",
+    "keywords": [
+      "Gates of Olympus 玩法",
+      "Gates of Olympus 怎么玩",
+      "Gates of Olympus 游戏介绍",
+      "Gates of Olympus RTP",
+      "Gates of Olympus 最高奖金"
+    ]
+  }
+]
